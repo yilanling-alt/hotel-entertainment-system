@@ -18,7 +18,7 @@ object Formentertainment: TFormentertainment
     Top = 80
     Width = 577
     Height = 313
-    ActivePage = TabSheet1
+    ActivePage = TabBar
     TabOrder = 0
     object Tabgym: TTabSheet
       Caption = 'Tabgym'
@@ -195,7 +195,7 @@ object Formentertainment: TFormentertainment
       Caption = 'TabBar'
       ImageIndex = 2
       object VirtualImage5: TVirtualImage
-        Left = 48
+        Left = -37
         Top = 3
         Width = 345
         Height = 159
@@ -239,7 +239,7 @@ object Formentertainment: TFormentertainment
       end
       object CheckBox9: TCheckBox
         Left = 240
-        Top = 263
+        Top = 175
         Width = 97
         Height = 17
         Caption = 'orange juice'
@@ -279,7 +279,7 @@ object Formentertainment: TFormentertainment
       end
       object CheckBox15: TCheckBox
         Left = 376
-        Top = 221
+        Top = 198
         Width = 97
         Height = 17
         Caption = 'nuts'
@@ -287,7 +287,7 @@ object Formentertainment: TFormentertainment
       end
       object CheckBox16: TCheckBox
         Left = 376
-        Top = 198
+        Top = 221
         Width = 97
         Height = 17
         Caption = 'sandwiches'
@@ -303,7 +303,7 @@ object Formentertainment: TFormentertainment
       end
       object CheckBox13: TCheckBox
         Left = 240
-        Top = 241
+        Top = 263
         Width = 97
         Height = 17
         Caption = 'yogurt'
@@ -311,7 +311,7 @@ object Formentertainment: TFormentertainment
       end
       object CheckBox12: TCheckBox
         Left = 240
-        Top = 218
+        Top = 240
         Width = 97
         Height = 17
         Caption = 'coke'
@@ -319,7 +319,7 @@ object Formentertainment: TFormentertainment
       end
       object CheckBox11: TCheckBox
         Left = 240
-        Top = 202
+        Top = 222
         Width = 97
         Height = 17
         Caption = 'still water'
@@ -327,7 +327,7 @@ object Formentertainment: TFormentertainment
       end
       object CheckBox10: TCheckBox
         Left = 240
-        Top = 186
+        Top = 198
         Width = 97
         Height = 17
         Caption = 'apple juice'
@@ -356,6 +356,15 @@ object Formentertainment: TFormentertainment
         ParentFont = False
         TabOrder = 17
         OnChange = RichEdit1Change
+      end
+      object Button5: TButton
+        Left = 398
+        Top = 119
+        Width = 75
+        Height = 25
+        Caption = 'add to bill'
+        TabOrder = 18
+        OnClick = Button1Click
       end
     end
     object TabSheet1: TTabSheet

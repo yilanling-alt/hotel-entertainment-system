@@ -80,6 +80,7 @@ type
     ToolButton1: TToolButton;
     ToolButton2: TToolButton;
     Button4: TButton;
+    Button5: TButton;
     procedure TabgymContextPopup(Sender: TObject; MousePos: TPoint;
       var Handled: Boolean);
     procedure TabrelaxContextPopup(Sender: TObject; MousePos: TPoint;
@@ -235,6 +236,15 @@ begin
       if JSONObj.TryGetValue<Boolean>('Guinness', B) then CheckBox6.Checked := B;
       if JSONObj.TryGetValue<Boolean>('red_wine', B) then CheckBox7.Checked := B;
       if JSONObj.TryGetValue<Boolean>('white_wine', B) then CheckBox8.Checked := B;
+    checkbox9.checked:=JSONObj.GetValue<Boolean>('orange_juice',False);
+    checkbox10.checked:=JSONObj.GetValue<Boolean>('apple_juice',False);
+    checkbox11.checked:=JSONObj.GetValue<Boolean>('still_water',False);
+    checkbox12.checked:=JSONObj.GetValue<Boolean>('coke',False);
+    checkbox13.checked:=JSONObj.GetValue<Boolean>('yogurt',False);
+    checkbox14.checked:=JSONObj.GetValue<Boolean>('crisps',False);
+    checkbox15.checked:=JSONObj.GetValue<Boolean>('nuts',False);
+    checkbox16.checked:=JSONObj.GetValue<Boolean>('sandwiches',False);
+    checkbox17.checked:=JSONObj.GetValue<Boolean>('chocolate_cake',False);
   finally
     JSONObj.Free;
   end;
@@ -243,7 +253,7 @@ end;
 
 procedure TFormentertainment.CheckBox18Click(Sender: TObject);
 begin
-   SaveRoomState('102');
+   SaveRoomState('202');
 
 end;
 
@@ -337,6 +347,15 @@ begin
     CheckBox19.Checked := False;
     CheckBox20.Checked := False;
     CheckBox21.Checked := False;
+    Checkbox9.checked:=False;
+    Checkbox10.checked:=False;
+    Checkbox11.checked:=False;
+    checkbox12.checked:=False;
+    Checkbox13.checked:=False;
+    Checkbox14.checked:=False;
+    Checkbox15.checked:=False;
+    Checkbox16.checked:=False;
+    Checkbox17.checked:=False;
 end;
 end;
 procedure TFormentertainment.TreeView1CustomDrawItem(Sender: TCustomTreeView;
