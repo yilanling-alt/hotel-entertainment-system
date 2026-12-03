@@ -18,7 +18,7 @@ object Formentertainment: TFormentertainment
     Top = 80
     Width = 577
     Height = 313
-    ActivePage = TabBar
+    ActivePage = Tabgym
     TabOrder = 0
     object Tabgym: TTabSheet
       Caption = 'Tabgym'
@@ -65,6 +65,15 @@ object Formentertainment: TFormentertainment
         Height = 17
         Caption = 'towel needed'
         TabOrder = 3
+      end
+      object HotKey1: THotKey
+        Left = 400
+        Top = 32
+        Width = 121
+        Height = 23
+        HotKey = 32833
+        TabOrder = 4
+        OnChange = HotKey1Change
       end
     end
     object Tabrelax: TTabSheet

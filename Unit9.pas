@@ -81,6 +81,7 @@ type
     ToolButton2: TToolButton;
     Button4: TButton;
     Button5: TButton;
+    HotKey1: THotKey;
     procedure TabgymContextPopup(Sender: TObject; MousePos: TPoint;
       var Handled: Boolean);
     procedure TabrelaxContextPopup(Sender: TObject; MousePos: TPoint;
@@ -99,6 +100,7 @@ type
     procedure TreeView1Change(Sender: TObject; Node: TTreeNode);
     procedure TreeView1CustomDrawItem(Sender: TCustomTreeView; Node: TTreeNode;
       State: TCustomDrawState; var DefaultDraw: Boolean);
+    procedure HotKey1Change(Sender: TObject);
 
 
 
@@ -284,6 +286,14 @@ end;
 
 
 
+
+procedure TFormentertainment.HotKey1Change(Sender: TObject);
+begin
+ if HotKey1.HotKey = 321 then
+begin
+  ShowMessage('成功触发了 Alt + A 快捷键！');
+end;
+end;
 
 procedure TFormentertainment.RichEdit1Change(Sender: TObject);
 begin
