@@ -10,78 +10,85 @@ uses
 
 type
   TFormentertainment = class(TForm)
-    hotel: TPageControl;
-    Tabgym: TTabSheet;
-    CheckBox1: TCheckBox;
-    CheckBox2: TCheckBox;
-    CheckBox3: TCheckBox;
-    CheckBox4: TCheckBox;
     ImageCollection1: TImageCollection;
-    VirtualImage1: TVirtualImage;
-    Tabrelax: TTabSheet;
-    RadioGroup1: TRadioGroup;
-    RadioButton1: TRadioButton;
-    RadioButton2: TRadioButton;
-    RadioButton3: TRadioButton;
-    VirtualImage2: TVirtualImage;
-    VirtualImage3: TVirtualImage;
-    VirtualImage4: TVirtualImage;
-    ComboBox1: TComboBox;
-    TabBar: TTabSheet;
-    ListBox1: TListBox;
-    CheckBox5: TCheckBox;
-    CheckBox6: TCheckBox;
-    CheckBox7: TCheckBox;
-    CheckBox8: TCheckBox;
-    whiskey: TCheckBox;
-    ListBox2: TListBox;
-    CheckBox9: TCheckBox;
-    Button1: TButton;
-    CheckBox10: TCheckBox;
-    CheckBox11: TCheckBox;
-    CheckBox12: TCheckBox;
-    CheckBox13: TCheckBox;
-    ListBox3: TListBox;
-    CheckBox14: TCheckBox;
-    CheckBox15: TCheckBox;
-    CheckBox16: TCheckBox;
-    CheckBox17: TCheckBox;
-    VirtualImage5: TVirtualImage;
     Button2: TButton;
     ColorBox1: TColorBox;
-    RichEdit1: TRichEdit;
     ComboBox2: TComboBox;
-    TabSheet1: TTabSheet;
-    ComboBox3: TComboBox;
-    DateTimePicker1: TDateTimePicker;
-    ComboBox4: TComboBox;
-    RadioGroup2: TRadioGroup;
-    RadioButton4: TRadioButton;
-    RadioButton5: TRadioButton;
-    CheckBox18: TCheckBox;
-    CheckBox19: TCheckBox;
-    CheckBox20: TCheckBox;
-    CheckBox21: TCheckBox;
-    Label1: TLabel;
-    Label2: TLabel;
-    ListBox4: TListBox;
-    Button3: TButton;
-    TrackBar1: TTrackBar;
-    Label3: TLabel;
-    ProgressBartemp: TProgressBar;
     Timerheat: TTimer;
-    Label4: TLabel;
-    Buttonheat: TButton;
     StatusBar1: TStatusBar;
-    TreeView1: TTreeView;
     ToolBar1: TToolBar;
     ImageList1: TImageList;
     ActionToolBar1: TActionToolBar;
     ToolButton1: TToolButton;
     ToolButton2: TToolButton;
     Button4: TButton;
-    Button5: TButton;
+    Edit1: TEdit;
+    UpDown1: TUpDown;
+    Edit2: TEdit;
+    Tabanimate: TPageControl;
+    Tabgym: TTabSheet;
+    VirtualImage1: TVirtualImage;
+    CheckBox1: TCheckBox;
+    CheckBox2: TCheckBox;
+    CheckBox3: TCheckBox;
+    CheckBox4: TCheckBox;
     HotKey1: THotKey;
+    Tabrelax: TTabSheet;
+    VirtualImage2: TVirtualImage;
+    VirtualImage3: TVirtualImage;
+    VirtualImage4: TVirtualImage;
+    Label4: TLabel;
+    RadioGroup1: TRadioGroup;
+    RadioButton1: TRadioButton;
+    RadioButton2: TRadioButton;
+    RadioButton3: TRadioButton;
+    ComboBox1: TComboBox;
+    Button1: TButton;
+    ProgressBartemp: TProgressBar;
+    Buttonheat: TButton;
+    TabBar: TTabSheet;
+    VirtualImage5: TVirtualImage;
+    ListBox1: TListBox;
+    CheckBox5: TCheckBox;
+    ListBox2: TListBox;
+    ListBox3: TListBox;
+    CheckBox9: TCheckBox;
+    CheckBox8: TCheckBox;
+    CheckBox7: TCheckBox;
+    CheckBox6: TCheckBox;
+    CheckBox17: TCheckBox;
+    CheckBox15: TCheckBox;
+    CheckBox16: TCheckBox;
+    CheckBox14: TCheckBox;
+    CheckBox13: TCheckBox;
+    CheckBox12: TCheckBox;
+    CheckBox11: TCheckBox;
+    CheckBox10: TCheckBox;
+    whiskey: TCheckBox;
+    RichEdit1: TRichEdit;
+    Button5: TButton;
+    TabSheet1: TTabSheet;
+    Label1: TLabel;
+    Label2: TLabel;
+    Label3: TLabel;
+    ComboBox3: TComboBox;
+    DateTimePicker1: TDateTimePicker;
+    ComboBox4: TComboBox;
+    RadioGroup2: TRadioGroup;
+    RadioButton4: TRadioButton;
+    RadioButton5: TRadioButton;
+    ListBox4: TListBox;
+    Button3: TButton;
+    CheckBox18: TCheckBox;
+    CheckBox19: TCheckBox;
+    CheckBox20: TCheckBox;
+    CheckBox21: TCheckBox;
+    TrackBar1: TTrackBar;
+    TreeView1: TTreeView;
+    TabSheet2: TTabSheet;
+    Animate1: TAnimate;
+    Button6: TButton;
+    Button7: TButton;
     procedure TabgymContextPopup(Sender: TObject; MousePos: TPoint;
       var Handled: Boolean);
     procedure TabrelaxContextPopup(Sender: TObject; MousePos: TPoint;
@@ -101,6 +108,8 @@ type
     procedure TreeView1CustomDrawItem(Sender: TCustomTreeView; Node: TTreeNode;
       State: TCustomDrawState; var DefaultDraw: Boolean);
     procedure HotKey1Change(Sender: TObject);
+    procedure Button6Click(Sender: TObject);
+    procedure Button7Click(Sender: TObject);
 
 
 
@@ -158,6 +167,18 @@ end;
 procedure TFormentertainment.Button4Click(Sender: TObject);
 begin
   discountclick;
+end;
+
+procedure TFormentertainment.Button6Click(Sender: TObject);
+begin
+ Animate1.Active := False; // 先关一下
+  Animate1.Repetitions := 0; // 0 代表无限循环（关键！）
+  Animate1.Active := True; // 重新开启
+end;
+
+procedure TFormentertainment.Button7Click(Sender: TObject);
+begin
+ Animate1.Active:=False;
 end;
 
 procedure  TFormentertainment.DiscountClick;

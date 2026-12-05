@@ -13,13 +13,132 @@ object Formentertainment: TFormentertainment
   StyleName = 'Windows'
   OnCreate = FormCreate
   TextHeight = 15
-  object hotel: TPageControl
+  object Button2: TButton
+    Left = 370
+    Top = 35
+    Width = 75
+    Height = 25
+    Caption = 'reset'
+    TabOrder = 0
+    OnClick = Button2Click
+  end
+  object ColorBox1: TColorBox
+    Left = 224
+    Top = 411
+    Width = 145
+    Height = 22
+    NoneColorColor = clBurlywood
+    TabOrder = 1
+  end
+  object ComboBox2: TComboBox
+    Left = 428
+    Top = 399
+    Width = 145
+    Height = 23
+    Style = csDropDownList
+    TabOrder = 2
+    OnChange = ComboBox2Change
+    Items.Strings = (
+      'Arial'
+      ''
+      'Times New Roman'
+      ''
+      'Consolas '
+      ''
+      'Microsoft YaHei')
+  end
+  object StatusBar1: TStatusBar
+    Left = 0
+    Top = 434
+    Width = 784
+    Height = 19
+    Panels = <
+      item
+        Width = 50
+      end>
+    SimplePanel = True
+  end
+  object ToolBar1: TToolBar
+    Left = 0
+    Top = 0
+    Width = 784
+    Height = 29
+    Caption = 'ToolBar1'
+    Images = ImageList1
+    TabOrder = 4
+    object ToolButton1: TToolButton
+      Left = 0
+      Top = 0
+      Caption = 'ToolButton1'
+      ImageIndex = 0
+    end
+    object ToolButton2: TToolButton
+      Left = 23
+      Top = 0
+      Caption = 'ToolButton2'
+      ImageIndex = 1
+    end
+    object ActionToolBar1: TActionToolBar
+      Left = 46
+      Top = 0
+      Width = 150
+      Height = 22
+      Caption = 'ActionToolBar1'
+      Color = clMenuBar
+      ColorMap.DisabledFontColor = 7171437
+      ColorMap.HighlightColor = clWhite
+      ColorMap.BtnSelectedFont = clBlack
+      ColorMap.UnusedColor = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ParentFont = False
+      Spacing = 0
+    end
+  end
+  object Button4: TButton
+    Left = 251
+    Top = 35
+    Width = 75
+    Height = 25
+    Caption = 'VIP discount'
+    TabOrder = 5
+    OnClick = Button4Click
+  end
+  object Edit1: TEdit
+    Left = 639
+    Top = 151
+    Width = 121
+    Height = 23
+    TabOrder = 6
+    Text = '0'
+  end
+  object UpDown1: TUpDown
+    Left = 760
+    Top = 151
+    Width = 16
+    Height = 23
+    Associate = Edit1
+    Max = 50
+    TabOrder = 7
+  end
+  object Edit2: TEdit
+    Left = 635
+    Top = 122
+    Width = 121
+    Height = 23
+    TabOrder = 8
+    Text = 'guest number'
+  end
+  object Tabanimate: TPageControl
     Left = 56
     Top = 80
     Width = 577
     Height = 313
-    ActivePage = Tabgym
-    TabOrder = 0
+    ActivePage = TabSheet2
+    TabOrder = 9
     object Tabgym: TTabSheet
       Caption = 'Tabgym'
       OnContextPopup = TabgymContextPopup
@@ -417,7 +536,7 @@ object Formentertainment: TFormentertainment
         Top = 3
         Width = 186
         Height = 23
-        Date = 46336.000000000000000000
+        Date = 46361.000000000000000000
         Time = 0.558087812496523800
         TabOrder = 1
       end
@@ -543,100 +662,37 @@ object Formentertainment: TFormentertainment
           000000000000000103330030003200}
       end
     end
-  end
-  object Button2: TButton
-    Left = 370
-    Top = 35
-    Width = 75
-    Height = 25
-    Caption = 'reset'
-    TabOrder = 1
-    OnClick = Button2Click
-  end
-  object ColorBox1: TColorBox
-    Left = 224
-    Top = 411
-    Width = 145
-    Height = 22
-    NoneColorColor = clBurlywood
-    TabOrder = 2
-  end
-  object ComboBox2: TComboBox
-    Left = 428
-    Top = 399
-    Width = 145
-    Height = 23
-    Style = csDropDownList
-    TabOrder = 3
-    OnChange = ComboBox2Change
-    Items.Strings = (
-      'Arial'
-      ''
-      'Times New Roman'
-      ''
-      'Consolas '
-      ''
-      'Microsoft YaHei')
-  end
-  object StatusBar1: TStatusBar
-    Left = 0
-    Top = 434
-    Width = 784
-    Height = 19
-    Panels = <
-      item
-        Width = 50
-      end>
-    SimplePanel = True
-  end
-  object ToolBar1: TToolBar
-    Left = 0
-    Top = 0
-    Width = 784
-    Height = 29
-    Caption = 'ToolBar1'
-    Images = ImageList1
-    TabOrder = 5
-    object ToolButton1: TToolButton
-      Left = 0
-      Top = 0
-      Caption = 'ToolButton1'
-      ImageIndex = 0
+    object TabSheet2: TTabSheet
+      Caption = 'TabSheet2'
+      ImageIndex = 4
+      object Button6: TButton
+        Left = 36
+        Top = 240
+        Width = 75
+        Height = 25
+        Caption = 'activate'
+        TabOrder = 1
+        OnClick = Button6Click
+      end
+      object Button7: TButton
+        Left = 136
+        Top = 240
+        Width = 75
+        Height = 25
+        Caption = 'stop'
+        TabOrder = 2
+        OnClick = Button7Click
+      end
+      object Animate1: TAnimate
+        Left = 36
+        Top = 3
+        Width = 273
+        Height = 214
+        AutoSize = False
+        CommonAVI = aviCopyFile
+        StopFrame = 22
+      end
     end
-    object ToolButton2: TToolButton
-      Left = 23
-      Top = 0
-      Caption = 'ToolButton2'
-      ImageIndex = 1
-    end
-    object ActionToolBar1: TActionToolBar
-      Left = 46
-      Top = 0
-      Width = 150
-      Height = 22
-      Caption = 'ActionToolBar1'
-      Color = clMenuBar
-      ColorMap.DisabledFontColor = 7171437
-      ColorMap.HighlightColor = clWhite
-      ColorMap.BtnSelectedFont = clBlack
-      ColorMap.UnusedColor = clWhite
-      Font.Charset = DEFAULT_CHARSET
-      Font.Color = clBlack
-      Font.Height = -12
-      Font.Name = 'Segoe UI'
-      Font.Style = []
-      ParentFont = False
-      Spacing = 0
-    end
-  end
-  object Button4: TButton
-    Left = 251
-    Top = 35
-    Width = 75
-    Height = 25
-    Caption = 'VIP discount'
-    TabOrder = 6
-    OnClick = Button4Click
   end
   object ImageCollection1: TImageCollection
     Images = <
@@ -61126,7 +61182,7 @@ object Formentertainment: TFormentertainment
   end
   object ImageList1: TImageList
     Left = 680
-    Top = 80
+    Top = 48
     Bitmap = {
       494C010106000800040010001000FFFFFFFFFF10FFFFFFFFFFFFFFFF424D3600
       0000000000003600000028000000400000002000000001002000000000000020
