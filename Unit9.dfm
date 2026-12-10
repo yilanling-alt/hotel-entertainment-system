@@ -137,7 +137,7 @@ object Formentertainment: TFormentertainment
     Top = 80
     Width = 577
     Height = 313
-    ActivePage = TabSheet2
+    ActivePage = Tabrelax
     TabOrder = 9
     object Tabgym: TTabSheet
       Caption = 'Tabgym'
@@ -184,15 +184,6 @@ object Formentertainment: TFormentertainment
         Height = 17
         Caption = 'towel needed'
         TabOrder = 3
-      end
-      object HotKey1: THotKey
-        Left = 400
-        Top = 32
-        Width = 121
-        Height = 23
-        HotKey = 32833
-        TabOrder = 4
-        OnChange = HotKey1Change
       end
     end
     object Tabrelax: TTabSheet
@@ -671,7 +662,7 @@ object Formentertainment: TFormentertainment
         Width = 75
         Height = 25
         Caption = 'activate'
-        TabOrder = 1
+        TabOrder = 0
         OnClick = Button6Click
       end
       object Button7: TButton
@@ -61454,5 +61445,23 @@ object Formentertainment: TFormentertainment
       0000000000000000000000000000000000000000000000000000000000000000
       0000000000000000000000000000000000000000000000000000000000000000
       000000000000}
+  end
+  object FDConnection1: TFDConnection
+    Params.Strings = (
+      'DriverID=SQLite'
+      'Database=C:\Users\HP\Desktop\delphi'#22270#26631#23454#20363'\hoteldemo.db')
+    LoginPrompt = False
+    Left = 696
+    Top = 232
+  end
+  object FDQuery1: TFDQuery
+    Connection = FDConnection1
+    Left = 696
+    Top = 296
+  end
+  object DataSource1: TDataSource
+    DataSet = FDQuery1
+    Left = 696
+    Top = 352
   end
 end
