@@ -137,7 +137,7 @@ object Formentertainment: TFormentertainment
     Top = 80
     Width = 577
     Height = 313
-    ActivePage = Tabrelax
+    ActivePage = TabSheet2
     TabOrder = 9
     object Tabgym: TTabSheet
       Caption = 'Tabgym'
@@ -682,6 +682,19 @@ object Formentertainment: TFormentertainment
         AutoSize = False
         CommonAVI = aviCopyFile
         StopFrame = 22
+      end
+      object DBGrid2: TDBGrid
+        Left = 136
+        Top = 88
+        Width = 320
+        Height = 120
+        DataSource = DataSource1
+        TabOrder = 3
+        TitleFont.Charset = DEFAULT_CHARSET
+        TitleFont.Color = clWindowText
+        TitleFont.Height = -12
+        TitleFont.Name = 'Segoe UI'
+        TitleFont.Style = []
       end
     end
   end
@@ -61450,12 +61463,16 @@ object Formentertainment: TFormentertainment
     Params.Strings = (
       'DriverID=SQLite'
       'Database=C:\Users\HP\Desktop\delphi'#22270#26631#23454#20363'\hoteldemo.db')
+    Connected = True
     LoginPrompt = False
     Left = 696
     Top = 232
   end
   object FDQuery1: TFDQuery
+    Active = True
     Connection = FDConnection1
+    SQL.Strings = (
+      'select*from gym_booking;')
     Left = 696
     Top = 296
   end
